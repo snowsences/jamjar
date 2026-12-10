@@ -1,4 +1,4 @@
-const CACHE = "jamjar-shell-v28";
+const CACHE = "jamjar-shell-v29";
 const BASE = new URL("./", self.registration.scope).pathname;
 const ASSETS = [
   BASE,
@@ -11,6 +11,10 @@ const ASSETS = [
   `${BASE}icon-192.png`,
   `${BASE}icon-512.png`,
   `${BASE}icon-maskable-512.png`,
+  `${BASE}launcher-192.png`,
+  `${BASE}launcher-512.png`,
+  `${BASE}launcher-maskable-512.png`,
+  `${BASE}launcher-apple-180.png`,
   `${BASE}fonts/figtree-400.woff2`,
   `${BASE}fonts/figtree-500.woff2`,
   `${BASE}fonts/figtree-600.woff2`,
